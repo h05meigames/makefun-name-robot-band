@@ -8,9 +8,9 @@ Entry for the [Name the Robot Band](https://make.fun/bounty/u-motasimfuad-name-t
 
 ## Entry
 
-> The Roombas — hit single "Suck It Up": five robots, one vacuum cleaner, and a drummer who only ever jams on the chorus.
+> The Roombas — hit single "Suck It Up": five robots, one of them a vacuum cleaner, and a drummer who only ever plays the chorus, because the verses are beneath him.
 
-**119 characters.**
+**163 characters.**
 
 ## Run
 
